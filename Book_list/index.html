@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Book List App</title>
+  </head>
+  <body>
+    <h2>Book List</h2>
+
+    <div>
+      <input type="text" id="bookNameInput" placeholder="Book name" />
+      <input type="text" id="authorNameInput" placeholder="Author Name" />
+      <button id="addBookButton">Add Book</button>
+    </div>
+
+    <table border="1px solid black" style="margin-top: 20px; width: 40%">
+      <thead>
+        <tr>
+          <th>Book Name</th>
+          <th>Author Name</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="bookList"></tbody>
+    </table>
+
+    <script src="script.js"></script>
+  </body>
+</html>
